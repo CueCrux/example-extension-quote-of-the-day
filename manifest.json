@@ -1,0 +1,54 @@
+{
+  "schema": "crux.integration.v1",
+  "id": "ext.quote",
+  "name": "Quote of the day",
+  "version": "0.1.0",
+  "publisher_passport_fpr": "p_f99e2c4057e5b9c96d91c7dbafb78dbd",
+  "summary": "Returns a programming-quote-of-the-day, optionally biased by a topic string.",
+  "entry": {
+    "kind": "external_tool",
+    "path": "external"
+  },
+  "capabilities": [],
+  "network": {
+    "allowed_hosts": [],
+    "requires_user_token": false
+  },
+  "data_access": {
+    "tenant_scopes": [
+      "selected"
+    ],
+    "content_preview": false,
+    "private_facts": false
+  },
+  "safety": {
+    "sandbox": "none",
+    "max_runtime_ms": 0,
+    "max_output_bytes": 0
+  },
+  "hashes": {
+    "manifest": "blake3:e587aefc3db41d45cfb68ae17a763d748eeed1cb4542e68a46b2173fa858160b"
+  },
+  "signature": {
+    "alg": "ed25519",
+    "passport_fpr": "p_f99e2c4057e5b9c96d91c7dbafb78dbd",
+    "public_key_hex": "651dff87282e5e5844a8f37db38669b2f9d5cdc377f7d72f92205fbb6351ca6e",
+    "sig": "Ef0mviKQx130z61ESOqWUf79zQkyL26TSWvHqubCjKjBx2iGjlfzUxNSFCAKostWZx46AtNGgJgkIlPZq4gLAg=="
+  },
+  "external_tool_endpoint": "http://127.0.0.1:8901/tools/call",
+  "tools": [
+    {
+      "name": "ext.quote.daily",
+      "description": "Quote of the day. Optional `topic: string` deterministically picks a topic-specific quote.",
+      "input_schema": {
+        "properties": {
+          "topic": {
+            "description": "Optional topic seed.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    }
+  ]
+}

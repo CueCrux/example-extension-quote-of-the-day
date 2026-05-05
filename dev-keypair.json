@@ -1,0 +1,6 @@
+{
+  "_comment": "PUBLIC DEV KEY. Deterministically derived from the literal label 'cuecrux-example-extension-quote-of-the-day-dev-key-v1'. SAFE to commit; UNSAFE for production. Anyone forking this repo should regenerate by changing the label and re-running `cargo run --bin sign-manifest`.",
+  "schema": "cuecrux.example-extension.dev-keypair.v1",
+  "signing_key_seed_hex": "0076f8ec4b2dc4c6cfc31d951e3ff257b39815a9b853ef6429968b190e6ccbca",
+  "passport_fpr_label": "p_quote_dev_v1"
+}
